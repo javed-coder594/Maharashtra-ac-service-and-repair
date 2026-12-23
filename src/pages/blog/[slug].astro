@@ -10,8 +10,50 @@ export function getStaticPaths() {
 const { post } = Astro.props;
 const Content = post.default;
 const meta = post.frontmatter;
+const siteUrl = "https://maharashtraacservice.com";
+const pageUrl = new URL(Astro.url.pathname, siteUrl).href;
+const imageUrl = meta.image ? new URL(meta.image, siteUrl).href : undefined;
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "mainEntityOfPage": { "@type": "WebPage", "@id": pageUrl },
+      "headline": meta.title,
+      "description": meta.metaDescription || meta.description,
+      "image": imageUrl ? [imageUrl] : undefined,
+      "datePublished": meta.date,
+      "dateModified": meta.date,
+      "author": { "@type": "Organization", "name": meta.author || "Maharashtra AC Service & Repair", "url": siteUrl },
+      "publisher": { "@type": "Organization", "name": "Maharashtra AC Service & Repair", "url": siteUrl },
+      "articleSection": meta.category,
+      "inLanguage": "en-IN",
+      "keywords": meta.slug === "ac-repair-wakad-pune" ? "AC repair Wakad, AC repair in Wakad, AC cooling problems, AC technician Wakad, AC service Wakad, AC water leakage repair" : undefined
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${pageUrl}#breadcrumb`,
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": `${siteUrl}/` },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": `${siteUrl}/blog/` },
+        { "@type": "ListItem", "position": 3, "name": meta.title, "item": pageUrl }
+      ]
+    },
+    ...(Array.isArray(meta.faqs) && meta.faqs.length ? [{
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": meta.faqs.map((faq: { question: string; answer: string }) => ({
+        "@type": "Question",
+        "name": faq.question,
+        "acceptedAnswer": { "@type": "Answer", "text": faq.answer }
+      }))
+    }] : [])
+  ]
+};
 ---
 <BlogLayout title={meta.metaTitle || meta.title} description={meta.metaDescription || meta.description}>
+  <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
   <header class="article-head">
     <span class="eyebrow">{meta.category}</span>
     <h1>{meta.title}</h1>
@@ -19,6 +61,7 @@ const meta = post.frontmatter;
   </header>
   {meta.image && <figure class="featured-figure">
     <img class="featured-image" src={meta.image} alt={meta.imageAlt || meta.title} width="1600" height="900" fetchpriority="high" decoding="async" />
+    {meta.imageCaption && <figcaption class="image-caption">{meta.imageCaption}</figcaption>}
   </figure>}
   <div class="post-content"><Content /></div>
 </BlogLayout>
@@ -28,7 +71,7 @@ const meta = post.frontmatter;
 .eyebrow:before{content:"";width:28px;height:2px;background:currentColor}
 .featured-figure{margin:0 0 34px}
 .featured-figure :global(.featured-image){display:block;width:100%;max-width:760px;height:auto;max-height:428px;aspect-ratio:16/9;object-fit:cover;margin-inline:auto;border-radius:18px;border:1px solid #cad9e5;box-shadow:0 14px 34px rgba(23,59,99,.10)}
-/* Consistent, responsive table design for every blog article */
+.image-caption{text-align:center;color:#718295;font-size:.84rem;margin:10px auto 0;max-width:760px}
 .post-content :global(table){display:block;width:100%;max-width:100%;overflow-x:auto;border-collapse:separate;border-spacing:0;margin:26px 0 32px;border:1px solid #dce6ee;border-radius:14px;background:#fff;box-shadow:0 8px 24px rgba(23,59,99,.07);font-size:.94rem;line-height:1.6;overscroll-behavior-x:contain}
 .post-content :global(thead){background:#0b344d;color:#fff}
 .post-content :global(th){padding:15px 18px;text-align:left;font-weight:750;white-space:normal;border-bottom:1px solid #dce6ee}
