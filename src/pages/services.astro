@@ -6,57 +6,32 @@ import CTA from "../components/CTA.astro";
 ---
 <MainLayout title="AC Services, Repair & Installation | Pune & Mumbai" description="Explore AC servicing, repair, installation, maintenance and refrigerant-related inspection options for homes and businesses in Pune and Mumbai.">
 <Header /><main>
-<section class="page-hero"><div class="container service-hero">
-  <div class="service-hero-copy"><span class="eyebrow">Our Services</span><h1>Complete AC care for homes, offices &amp; businesses.</h1><p>Explore detailed information for routine service, repairs, installation, gas-related work, maintenance and specialist AC requirements. Find the right support for your home or business across Pune and Mumbai.</p><div class="service-hero-actions"><a class="btn btn--primary" href="/contact/">Request Service</a><a class="btn btn--secondary" href="tel:+917378351743">Call Now <span>↗</span></a></div></div>
-  <div class="service-hero-slider" aria-label="Explore all 12 AC services">
-    <div class="service-hero-slider-label"><span>EXPLORE OUR SERVICES</span><strong>12 services for complete AC care</strong></div>
-    <div class="service-marquee-rows"><div class="service-marquee-window" aria-label="AC services, first row moving left">
-        <div class="service-marquee-track service-marquee-left">
-          {[
-            ["01","AC Service","ac-service"],["02","AC Repair","ac-repair"],["03","AC Installation","ac-installation"],["04","AC Uninstallation","ac-uninstallation"],["05","AC Gas Filling","ac-gas-filling"],["06","Gas Leakage Repair","ac-gas-leakage"]
-          ].map(([number,title,id])=><a class="service-marquee-card" href={"/services/#"+id}><span>{number}</span><strong>{title}</strong><b aria-hidden="true">↗</b></a>)}
-          {[
-            ["01","AC Service","ac-service"],["02","AC Repair","ac-repair"],["03","AC Installation","ac-installation"],["04","AC Uninstallation","ac-uninstallation"],["05","AC Gas Filling","ac-gas-filling"],["06","Gas Leakage Repair","ac-gas-leakage"]
-          ].map(([number,title,id])=><a class="service-marquee-card" href={"/services/#"+id} tabindex="-1" aria-hidden="true"><span>{number}</span><strong>{title}</strong><b aria-hidden="true">↗</b></a>)}
-        </div>
+<section class="page-hero">
+  <div class="container service-hero">
+    <div class="service-hero-copy">
+      <span class="eyebrow">Our Services</span>
+      <h1>Complete AC care for homes, offices &amp; businesses.</h1>
+      <p>From routine servicing and urgent repairs to installation and maintenance, get practical AC support for your space. Explore our services across Pune and Mumbai and choose the right help for your requirement.</p>
+      <div class="service-hero-actions">
+        <a class="btn btn--primary" href="/contact/">Request Service</a>
+        <a class="btn btn--secondary" href="tel:+917378351743">Call Now <span>↗</span></a>
       </div>
-      <div class="service-marquee-window" aria-label="AC services, second row moving right">
-        <div class="service-marquee-track service-marquee-right">
-          {[
-            ["07","AC Maintenance","ac-maintenance"],["08","Split AC Service","split-ac-service"],["09","Window AC Service","window-ac-service"],["10","Cassette AC Service","cassette-ac-service"],["11","AC Not Cooling","ac-not-cooling"],["12","AC Relocation","ac-relocation"]
-          ].map(([number,title,id])=><a class="service-marquee-card" href={"/services/#"+id}><span>{number}</span><strong>{title}</strong><b aria-hidden="true">↗</b></a>)}
-          {[
-            ["07","AC Maintenance","ac-maintenance"],["08","Split AC Service","split-ac-service"],["09","Window AC Service","window-ac-service"],["10","Cassette AC Service","cassette-ac-service"],["11","AC Not Cooling","ac-not-cooling"],["12","AC Relocation","ac-relocation"]
-          ].map(([number,title,id])=><a class="service-marquee-card" href={"/services/#"+id} tabindex="-1" aria-hidden="true"><span>{number}</span><strong>{title}</strong><b aria-hidden="true">↗</b></a>)}
-        </div>
-      </div></div>
-  </div>
-</div></section>
-AC needs, in one place.</h2>
-      <p>Explore our 12 AC service options for homes, offices and businesses across Pune and Mumbai.</p>
-      <a class="text-link" href="#service-directory">Explore service details →</a>
+      <div class="service-hero-trust">
+        <span><b>12</b> AC service options</span>
+        <span><b>2</b> cities covered</span>
+        <span><b>Home &amp; business</b> support</span>
+      </div>
     </div>
-    <div class="service-marquee-rows">
-      <div class="service-marquee-window" aria-label="AC services, first row moving left">
-        <div class="service-marquee-track service-marquee-left">
-          {[
-            ["01","AC Service","ac-service"],["02","AC Repair","ac-repair"],["03","AC Installation","ac-installation"],["04","AC Uninstallation","ac-uninstallation"],["05","AC Gas Filling","ac-gas-filling"],["06","Gas Leakage Repair","ac-gas-leakage"]
-          ].map(([number,title,id])=><a class="service-marquee-card" href={"/services/#"+id}><span>{number}</span><strong>{title}</strong><b aria-hidden="true">↗</b></a>)}
-          {[
-            ["01","AC Service","ac-service"],["02","AC Repair","ac-repair"],["03","AC Installation","ac-installation"],["04","AC Uninstallation","ac-uninstallation"],["05","AC Gas Filling","ac-gas-filling"],["06","Gas Leakage Repair","ac-gas-leakage"]
-          ].map(([number,title,id])=><a class="service-marquee-card" href={"/services/#"+id} tabindex="-1" aria-hidden="true"><span>{number}</span><strong>{title}</strong><b aria-hidden="true">↗</b></a>)}
-        </div>
+    <div class="service-hero-visual">
+      <div class="service-visual-glow"></div>
+      <div class="service-visual-main">
+        <img src="/images/ac-service-pune.svg" alt="Air conditioner service illustration for homes and businesses" width="1200" height="700" fetchpriority="high" />
       </div>
-      <div class="service-marquee-window" aria-label="AC services, second row moving right">
-        <div class="service-marquee-track service-marquee-right">
-          {[
-            ["07","AC Maintenance","ac-maintenance"],["08","Split AC Service","split-ac-service"],["09","Window AC Service","window-ac-service"],["10","Cassette AC Service","cassette-ac-service"],["11","AC Not Cooling","ac-not-cooling"],["12","AC Relocation","ac-relocation"]
-          ].map(([number,title,id])=><a class="service-marquee-card" href={"/services/#"+id}><span>{number}</span><strong>{title}</strong><b aria-hidden="true">↗</b></a>)}
-          {[
-            ["07","AC Maintenance","ac-maintenance"],["08","Split AC Service","split-ac-service"],["09","Window AC Service","window-ac-service"],["10","Cassette AC Service","cassette-ac-service"],["11","AC Not Cooling","ac-not-cooling"],["12","AC Relocation","ac-relocation"]
-          ].map(([number,title,id])=><a class="service-marquee-card" href={"/services/#"+id} tabindex="-1" aria-hidden="true"><span>{number}</span><strong>{title}</strong><b aria-hidden="true">↗</b></a>)}
-        </div>
+      <div class="service-visual-location">
+        <span class="location-mark">⌖</span>
+        <div><strong>Pune &amp; Mumbai</strong><small>AC service coverage</small></div>
       </div>
+      <div class="service-visual-note"><span class="note-icon">✓</span><div><strong>Complete AC care</strong><small>Service · Repair · Installation</small></div></div>
     </div>
   </div>
 </section>
@@ -139,4 +114,30 @@ AC needs, in one place.</h2>
 @media(max-width:1000px){.service-hero{grid-template-columns:1fr;gap:34px}.service-hero-copy h1{max-width:760px}.service-hero-copy p{max-width:760px}.service-hero-slider{padding:0}.service-hero-slider-label{margin-left:0}}
 @media(max-width:600px){.page-hero{padding:54px 0 58px}.service-hero{gap:28px}.service-hero-copy h1{font-size:clamp(2.5rem,9.5vw,3.7rem);line-height:1.05}.service-hero-copy p{text-align:left}.service-hero-slider-label strong{font-size:1.05rem}.service-hero-slider .service-marquee-card{flex-basis:158px;min-height:74px}.service-hero-slider .service-marquee-left{animation-duration:30s}.service-hero-slider .service-marquee-right{animation-duration:34s}}
 @media(prefers-reduced-motion:reduce){.service-hero-slider .service-marquee-track{animation:none}}
+
+/* Clean two-column Services hero with a single static AC visual. */
+.page-hero{position:relative;overflow:hidden;padding:88px 0 92px;background:linear-gradient(118deg,#0b2448 0%,#123d68 58%,#17608a 100%)}
+.page-hero:after{content:"";position:absolute;width:560px;height:560px;right:-210px;top:-250px;border:1px solid rgba(255,255,255,.08);border-radius:50%;box-shadow:0 0 0 55px rgba(255,255,255,.025),0 0 0 110px rgba(255,255,255,.018);pointer-events:none}
+.service-hero{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(390px,.98fr);gap:64px;align-items:center;max-width:1220px}
+.service-hero-copy{min-width:0}
+.service-hero-copy .eyebrow{color:#ff9a3d}
+.service-hero-copy h1{max-width:690px;margin:18px 0 22px;color:#fff;font-size:clamp(2.8rem,4.7vw,4.5rem);line-height:1.06;letter-spacing:-.047em;text-wrap:balance}
+.service-hero-copy p{max-width:610px;margin:0;color:#d8e6f2;font-size:1.08rem;line-height:1.8;text-align:left}
+.service-hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.service-hero-trust{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:34px;padding-top:22px;border-top:1px solid rgba(255,255,255,.17)}
+.service-hero-trust span{display:flex;align-items:baseline;gap:6px;color:#c5d7e7;font-size:.78rem}
+.service-hero-trust b{color:#fff;font-size:.9rem}
+.service-hero-visual{position:relative;min-width:0;min-height:390px;display:grid;place-items:center}
+.service-visual-glow{position:absolute;width:76%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(56,154,211,.3),rgba(56,154,211,.08) 55%,transparent 72%);filter:blur(8px)}
+.service-visual-main{position:relative;width:min(100%,560px);overflow:hidden;border:1px solid rgba(255,255,255,.22);border-radius:28px;background:#edf6fc;box-shadow:0 28px 65px rgba(0,12,35,.3);transform:rotate(1.5deg)}
+.service-visual-main img{display:block;width:100%;height:auto;aspect-ratio:12/7;object-fit:cover}
+.service-visual-location,.service-visual-note{position:absolute;z-index:2;display:flex;align-items:center;gap:11px;padding:13px 16px;border:1px solid rgba(255,255,255,.72);border-radius:15px;background:rgba(255,255,255,.96);box-shadow:0 12px 32px rgba(0,18,42,.2);color:#153c60}
+.service-visual-location{left:-4px;top:28px}
+.service-visual-note{right:-8px;bottom:24px}
+.service-visual-location strong,.service-visual-note strong{display:block;font-size:.9rem;line-height:1.3}
+.service-visual-location small,.service-visual-note small{display:block;margin-top:3px;color:#71869a;font-size:.7rem}
+.location-mark,.note-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:#eaf4fb;color:#1685b7;font-size:1.25rem;font-weight:900}
+.note-icon{background:#fff1e5;color:#e87516}
+@media(max-width:1000px){.page-hero{padding:70px 0 76px}.service-hero{grid-template-columns:1fr;gap:42px}.service-hero-copy h1{max-width:800px}.service-hero-copy p{max-width:760px}.service-hero-visual{width:min(100%,680px);margin:0 auto;min-height:340px}.service-visual-location{left:0}.service-visual-note{right:0}}
+@media(max-width:600px){.page-hero{padding:54px 0 62px}.service-hero{gap:30px}.service-hero-copy h1{font-size:clamp(2.55rem,10vw,3.6rem);line-height:1.05}.service-hero-copy p{font-size:1rem;line-height:1.7}.service-hero-trust{gap:10px 14px;margin-top:25px;padding-top:18px}.service-hero-trust span{font-size:.7rem}.service-hero-visual{min-height:250px;padding:20px 4px}.service-visual-main{border-radius:19px}.service-visual-location{top:0;left:0;padding:10px 12px}.service-visual-note{right:0;bottom:0;padding:10px 12px}.service-visual-location strong,.service-visual-note strong{font-size:.78rem}.service-visual-location small,.service-visual-note small{font-size:.62rem}}
 </style>
