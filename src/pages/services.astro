@@ -22,16 +22,12 @@ import CTA from "../components/CTA.astro";
         <span><b>Home &amp; business</b> support</span>
       </div>
     </div>
-    <div class="service-hero-visual">
-      <div class="service-visual-glow"></div>
-      <div class="service-visual-main">
-        <img src="/images/ac-service-pune.svg" alt="Air conditioner service illustration for homes and businesses" width="1200" height="700" fetchpriority="high" />
+    <div class="service-hero-slider" aria-label="All 12 AC services">
+      <div class="service-hero-slider-heading"><span>OUR SERVICE RANGE</span><strong>Find the right AC support</strong><small>12 services · Pune &amp; Mumbai</small></div>
+      <div class="service-marquee-rows">
+        <div class="service-marquee-window" aria-label="First row of AC services moving left"><div class="service-marquee-track service-marquee-left"><a class="service-marquee-card" href={"/services/#ac-service"><span>01</span><strong>AC Service</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#ac-repair"><span>02</span><strong>AC Repair</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#ac-installation"><span>03</span><strong>AC Installation</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#ac-uninstallation"><span>04</span><strong>AC Uninstallation</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#ac-gas-filling"><span>05</span><strong>AC Gas Filling</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#ac-gas-leakage"><span>06</span><strong>Gas Leakage Repair</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#ac-service" } tabindex="-1" aria-hidden="true"><span>01</span><strong>AC Service</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#ac-repair" } tabindex="-1" aria-hidden="true"><span>02</span><strong>AC Repair</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#ac-installation" } tabindex="-1" aria-hidden="true"><span>03</span><strong>AC Installation</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#ac-uninstallation" } tabindex="-1" aria-hidden="true"><span>04</span><strong>AC Uninstallation</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#ac-gas-filling" } tabindex="-1" aria-hidden="true"><span>05</span><strong>AC Gas Filling</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#ac-gas-leakage" } tabindex="-1" aria-hidden="true"><span>06</span><strong>Gas Leakage Repair</strong><b aria-hidden="true">↗</b></a></div></div>
+        <div class="service-marquee-window" aria-label="Second row of AC services moving right"><div class="service-marquee-track service-marquee-right"><a class="service-marquee-card" href={"/services/#ac-maintenance"><span>07</span><strong>AC Maintenance</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#split-ac-service"><span>08</span><strong>Split AC Service</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#window-ac-service"><span>09</span><strong>Window AC Service</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#cassette-ac-service"><span>10</span><strong>Cassette AC Service</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#ac-not-cooling"><span>11</span><strong>AC Not Cooling</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#ac-relocation"><span>12</span><strong>AC Relocation</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#ac-maintenance" } tabindex="-1" aria-hidden="true"><span>07</span><strong>AC Maintenance</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#split-ac-service" } tabindex="-1" aria-hidden="true"><span>08</span><strong>Split AC Service</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#window-ac-service" } tabindex="-1" aria-hidden="true"><span>09</span><strong>Window AC Service</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#cassette-ac-service" } tabindex="-1" aria-hidden="true"><span>10</span><strong>Cassette AC Service</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#ac-not-cooling" } tabindex="-1" aria-hidden="true"><span>11</span><strong>AC Not Cooling</strong><b aria-hidden="true">↗</b></a><a class="service-marquee-card" href={"/services/#ac-relocation" } tabindex="-1" aria-hidden="true"><span>12</span><strong>AC Relocation</strong><b aria-hidden="true">↗</b></a></div></div>
       </div>
-      <div class="service-visual-location">
-        <span class="location-mark">⌖</span>
-        <div><strong>Pune &amp; Mumbai</strong><small>AC service coverage</small></div>
-      </div>
-      <div class="service-visual-note"><span class="note-icon">✓</span><div><strong>Complete AC care</strong><small>Service · Repair · Installation</small></div></div>
     </div>
   </div>
 </section>
@@ -140,4 +136,32 @@ import CTA from "../components/CTA.astro";
 .note-icon{background:#fff1e5;color:#e87516}
 @media(max-width:1000px){.page-hero{padding:70px 0 76px}.service-hero{grid-template-columns:1fr;gap:42px}.service-hero-copy h1{max-width:800px}.service-hero-copy p{max-width:760px}.service-hero-visual{width:min(100%,680px);margin:0 auto;min-height:340px}.service-visual-location{left:0}.service-visual-note{right:0}}
 @media(max-width:600px){.page-hero{padding:54px 0 62px}.service-hero{gap:30px}.service-hero-copy h1{font-size:clamp(2.55rem,10vw,3.6rem);line-height:1.05}.service-hero-copy p{font-size:1rem;line-height:1.7}.service-hero-trust{gap:10px 14px;margin-top:25px;padding-top:18px}.service-hero-trust span{font-size:.7rem}.service-hero-visual{min-height:250px;padding:20px 4px}.service-visual-main{border-radius:19px}.service-visual-location{top:0;left:0;padding:10px 12px}.service-visual-note{right:0;bottom:0;padding:10px 12px}.service-visual-location strong,.service-visual-note strong{font-size:.78rem}.service-visual-location small,.service-visual-note small{font-size:.62rem}}
+ 
+/* Final Services hero layout: aligned copy on the left and two moving service rows on the right. */
+.page-hero{padding:76px 0 82px}
+.service-hero{width:min(100%,1220px);max-width:1220px;margin-inline:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.service-hero-copy{width:100%;max-width:590px;justify-self:start}
+.service-hero-copy .eyebrow{display:inline-flex;margin-bottom:8px}
+.service-hero-copy h1{max-width:570px;margin:12px 0 20px;font-size:clamp(2.65rem,4.1vw,4.15rem);line-height:1.08;letter-spacing:-.045em;text-wrap:balance}
+.service-hero-copy p{max-width:550px;margin:0;line-height:1.75;text-align:left}
+.service-hero-actions{margin-top:27px}
+.service-hero-trust{margin-top:28px;gap:10px 18px}
+.service-hero-slider{width:100%;min-width:0;max-width:600px;justify-self:end;padding:18px 0 18px 8px}
+.service-hero-slider-heading{display:flex;flex-direction:column;gap:7px;margin:0 0 23px 12px}
+.service-hero-slider-heading span{color:#ff9a3d;font-size:.72rem;font-weight:900;letter-spacing:.15em}
+.service-hero-slider-heading strong{color:#fff;font-size:clamp(1.25rem,2vw,1.65rem);line-height:1.25}
+.service-hero-slider-heading small{color:#c5d7e7;font-size:.82rem}
+.service-hero-slider .service-marquee-rows{display:grid;gap:18px;min-width:0}
+.service-hero-slider .service-marquee-window{width:100%;overflow:hidden;min-width:0;padding:5px 0 9px;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.service-hero-slider .service-marquee-track{display:flex;align-items:stretch;width:max-content;gap:12px;will-change:transform}
+.service-hero-slider .service-marquee-left{animation:service-scroll-left 34s linear infinite}
+.service-hero-slider .service-marquee-right{animation:service-scroll-right 38s linear infinite}
+.service-hero-slider .service-marquee-window:hover .service-marquee-track{animation-play-state:paused}
+.service-hero-slider .service-marquee-card{flex:0 0 174px;min-height:82px;grid-template-columns:27px minmax(0,1fr) 14px;gap:8px;padding:12px;border:1px solid rgba(255,255,255,.62);border-radius:13px;background:#fff;color:#173b63;box-shadow:0 9px 22px rgba(0,10,30,.16)}
+.service-hero-slider .service-marquee-card strong{font-size:.82rem;line-height:1.3}
+.service-hero-slider .service-marquee-card>span{font-size:.69rem}
+@media(max-width:1050px){.service-hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}.service-hero-copy h1{font-size:clamp(2.45rem,4vw,3.5rem)}.service-hero-slider{padding-left:0}.service-hero-slider .service-marquee-card{flex-basis:155px}}
+@media(max-width:780px){.page-hero{padding:58px 0 64px}.service-hero{grid-template-columns:1fr;gap:36px}.service-hero-copy{max-width:700px}.service-hero-copy h1{max-width:650px;font-size:clamp(2.6rem,8vw,3.8rem)}.service-hero-copy p{max-width:650px}.service-hero-slider{max-width:700px;justify-self:start;padding:0}.service-hero-slider-heading{margin-left:0}}
+@media(max-width:600px){.service-hero{gap:28px}.service-hero-copy h1{font-size:clamp(2.45rem,10vw,3.45rem)}.service-hero-copy p{font-size:1rem}.service-hero-trust{display:flex;gap:9px 13px}.service-hero-trust span{font-size:.68rem}.service-hero-slider .service-marquee-card{flex-basis:148px;min-height:76px;padding:10px}.service-hero-slider .service-marquee-left{animation-duration:30s}.service-hero-slider .service-marquee-right{animation-duration:34s}}
+@media(prefers-reduced-motion:reduce){.service-hero-slider .service-marquee-track{animation:none}}
 </style>
