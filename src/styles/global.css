@@ -6,3 +6,11 @@
 
 /* Remove the decorative leading line from eyebrow labels site-wide. */
 .eyebrow:before,.eyebrow::before{content:none!important;display:none!important;width:0!important}
+
+/* Keep the height and vertical alignment of inner-page hero sections consistent. */
+.page-hero{min-height:560px;display:flex;align-items:center;padding-top:72px;padding-bottom:72px}
+.page-hero>.container{width:min(1180px,calc(100% - 40px))}
+@media(max-width:700px){
+  .page-hero{min-height:520px;padding-top:58px;padding-bottom:58px}
+  .page-hero>.container{width:min(100% - 28px,1180px)}
+}
