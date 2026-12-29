@@ -118,4 +118,14 @@ import CTA from "../components/CTA.astro";
 .hero .btn-primary{background:#f47a00!important;color:#fff!important}.hero .btn-secondary{background:#fff!important;color:#173b63!important;border-color:#fff!important}
 .hero-visual{min-width:0}.cool-glow{background:radial-gradient(circle,#28628d 0%,rgba(35,133,200,.23) 58%,transparent 75%)!important}
 @media(max-width:850px){.hero-content{grid-template-columns:1fr!important;gap:24px!important}.hero-copy{text-align:center}.hero-visual{width:min(100%,600px);margin:auto}}
+
+/* Homepage hero service box: one continuous left-moving row of all 12 services. */
+.hero-service-list{overflow:hidden;max-width:100%;padding:20px 22px 22px}
+.hero-service-list .service-pills{display:block!important;width:100%;overflow:hidden;white-space:nowrap;mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
+.hero-service-list .service-pills-track{display:flex;align-items:center;gap:9px;width:max-content;animation:home-service-slide-left 38s linear infinite;will-change:transform}
+.hero-service-list .service-pills-track>a{display:inline-flex;flex:0 0 auto;align-items:center;justify-content:center;white-space:nowrap;padding:10px 14px}
+.hero-service-list .service-pills:hover .service-pills-track,.hero-service-list .service-pills:focus-within .service-pills-track{animation-play-state:paused}
+@keyframes home-service-slide-left{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:560px){.hero-service-list{padding:17px 14px}.hero-service-list .service-pills-track>a{font-size:.73rem;padding:9px 11px}}
+@media(prefers-reduced-motion:reduce){.hero-service-list .service-pills-track{animation:none}}
 </style>
